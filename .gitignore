@@ -1,0 +1,30 @@
+# Sensitive
+workspace/.env
+workspace/skills/**/.env
+credentials/
+agents/*/agent/auth-profiles.json
+
+# Sessions (contain secrets in conversation logs)
+**/sessions/
+**/sessions/**
+
+# Runtime / transient
+delivery-queue/
+logs/
+workspace/.tmp
+workspace/agent_commands.queue
+workspace/agent_commands.results
+workspace/firecrawl-venv/
+telegram/
+devices/
+media/
+update-check.json
+
+# Large / generated
+*.sqlite
+memory/
+
+# Python venvs
+**/.venv/
+**/venv/
+**/__pycache__/

@@ -1,0 +1,28 @@
+{
+"agents": [
+{
+"name": "BruceResearchBot",
+"role": "bruce",
+"bot_token": "8528642833:AAHXv6H_Ss76xWLaUD2b8rd95M83dcsjub0",
+"default_agent": "bruce"
+},
+{
+"name": "WayneSchedulerBot",
+"role": "wayne",
+"bot_token": "8357291226:AAGurCNPkPUncZdexJ_Gsfb_EIycylMagW8",
+"default_agent": "wayne"
+}
+],
+
+"memory_backend": "qmd",
+
+"skills": [
+"tavily",
+"web-search-plus",
+"firecrawl-search"
+],
+
+"tools": {
+    "web_search": "web-search-plus"
+}
+}

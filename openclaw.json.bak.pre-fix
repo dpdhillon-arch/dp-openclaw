@@ -1,0 +1,329 @@
+{
+  "meta": {
+    "lastTouchedVersion": "2026.2.19",
+    "lastTouchedAt": "2026-03-08T17:10:13.864Z"
+  },
+  "update": {
+    "channel": "stable",
+    "checkOnStart": false
+  },
+  "browser": {
+    "headless": true,
+    "noSandbox": true,
+    "defaultProfile": "openclaw"
+  },
+  "models": {
+    "mode": "merge",
+    "providers": {
+      "nexos": {
+        "baseUrl": "https://api.nexos.ai/v1",
+        "apiKey": "nexos-team-a57a8a264175788293a155d9fa5e211b8cd6fbe5af8e1b8397f8a9e8fab9b45f3ee494b70192e231c7e9f081518be19d2982821eea3a00326e27961c77cd8b6e",
+        "api": "openai-completions",
+        "auth": "api-key",
+        "models": [
+          {
+            "id": "2446735d-4670-4d15-8b4f-953135279377",
+            "name": "Nexos Gpt 4 1",
+            "reasoning": true,
+            "input": [
+              "text",
+              "image"
+            ],
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "maxTokens": 8192,
+            "contextWindow": 200000,
+            "compat": {
+              "supportsStore": true,
+              "supportsDeveloperRole": true,
+              "supportsReasoningEffort": false
+            }
+          },
+          {
+            "id": "92a3ba95-28fb-4354-a256-ef00815cdfef",
+            "name": "Nexos Gpt 5 2",
+            "reasoning": true,
+            "input": [
+              "text",
+              "image"
+            ],
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "maxTokens": 8192,
+            "contextWindow": 200000,
+            "compat": {
+              "supportsStore": true,
+              "supportsDeveloperRole": true,
+              "supportsReasoningEffort": false
+            }
+          },
+          {
+            "id": "e6b11b60-54c0-4581-b748-cf76c6b1470d",
+            "name": "Nexos Gemini 3 Flash Preview",
+            "reasoning": true,
+            "input": [
+              "text",
+              "image"
+            ],
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "maxTokens": 8192,
+            "contextWindow": 200000,
+            "compat": {
+              "supportsStore": true,
+              "supportsDeveloperRole": true,
+              "supportsReasoningEffort": false
+            }
+          },
+          {
+            "id": "51bd8f76-0f3a-42bd-9806-eb297ab82d07",
+            "name": "Nexos Anthropic Claude Opus 4 6 @ Default",
+            "reasoning": true,
+            "input": [
+              "text",
+              "image"
+            ],
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "maxTokens": 8192,
+            "contextWindow": 200000,
+            "compat": {
+              "supportsStore": true,
+              "supportsDeveloperRole": true,
+              "supportsReasoningEffort": false
+            }
+          },
+          {
+            "id": "14a174ac-f22d-429e-a88d-3cdcae5600e8",
+            "name": "Nexos Anthropic Claude Sonnet 4 5 @ 20250929",
+            "reasoning": true,
+            "input": [
+              "text",
+              "image"
+            ],
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "maxTokens": 8192,
+            "contextWindow": 200000,
+            "compat": {
+              "supportsStore": true,
+              "supportsDeveloperRole": true,
+              "supportsReasoningEffort": false
+            }
+          },
+          {
+            "id": "f523686d-526d-4746-90cc-6a5d53148a51",
+            "name": "Nexos Claude Opus 4 20250514",
+            "reasoning": true,
+            "input": [
+              "text",
+              "image"
+            ],
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "maxTokens": 8192,
+            "contextWindow": 200000,
+            "compat": {
+              "supportsStore": true,
+              "supportsDeveloperRole": true,
+              "supportsReasoningEffort": false
+            }
+          },
+          {
+            "id": "f1975e16-fcb5-4def-adba-4ff2a5f766bc",
+            "name": "Nexos Grok 4 0709",
+            "reasoning": true,
+            "input": [
+              "text",
+              "image"
+            ],
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "maxTokens": 8192,
+            "contextWindow": 200000,
+            "compat": {
+              "supportsStore": true,
+              "supportsDeveloperRole": true,
+              "supportsReasoningEffort": false
+            }
+          }
+        ]
+      }
+    }
+  },
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "Nexos Gpt 4 1"
+      },
+      "models": {
+        "nexos/2446735d-4670-4d15-8b4f-953135279377": {
+          "alias": "Nexos Gpt 4 1"
+        },
+        "nexos/92a3ba95-28fb-4354-a256-ef00815cdfef": {
+          "alias": "Nexos Gpt 5 2"
+        },
+        "nexos/e6b11b60-54c0-4581-b748-cf76c6b1470d": {
+          "alias": "Nexos Gemini 3 Flash Preview"
+        },
+        "nexos/51bd8f76-0f3a-42bd-9806-eb297ab82d07": {
+          "alias": "Nexos Anthropic Claude Opus 4 6 @ Default"
+        },
+        "nexos/14a174ac-f22d-429e-a88d-3cdcae5600e8": {
+          "alias": "Nexos Anthropic Claude Sonnet 4 5 @ 20250929"
+        },
+        "nexos/f523686d-526d-4746-90cc-6a5d53148a51": {
+          "alias": "Nexos Claude Opus 4 20250514"
+        },
+        "nexos/f1975e16-fcb5-4def-adba-4ff2a5f766bc": {
+          "alias": "Nexos Grok 4 0709"
+        }
+      },
+      "compaction": {
+        "mode": "safeguard"
+      }
+    },
+    "list": [
+      {
+        "id": "main",
+        "name": "main"
+      }
+    ]
+  },
+  "commands": {
+    "native": "auto",
+    "nativeSkills": "auto",
+    "bash": true,
+    "restart": true
+  },
+  "hooks": {
+    "token": "IhHBjOOLpqgobdanYCHAGZ1IV6sjxCMa"
+  },
+  "channels": {
+    "whatsapp": {
+      "dmPolicy": "allowlist",
+      "selfChatMode": true,
+      "allowFrom": [
+        "+85290388714"
+      ],
+      "groupAllowFrom": [
+        "+85290388714"
+      ],
+      "groupPolicy": "allowlist",
+      "debounceMs": 0,
+      "accounts": {
+        "custom-1": {
+          "dmPolicy": "pairing",
+          "groupPolicy": "allowlist",
+          "debounceMs": 0
+        }
+      },
+      "mediaMaxMb": 50,
+      "actions": {
+        "reactions": false,
+        "sendMessage": false,
+        "polls": false
+      }
+    },
+    "telegram": {
+      "enabled": true,
+      "dmPolicy": "pairing",
+      "botToken": "8528642833:AAHXv6H_Ss76xWLaUD2b8rd95M83dcsjub0",
+      "allowFrom": [],
+      "groupPolicy": "allowlist",
+      "dms": {},
+      "chunkMode": "length",
+      "blockStreamingCoalesce": {
+        "idleMs": 0
+      },
+      "streamMode": "partial",
+      "actions": {
+        "reactions": true,
+        "sendMessage": true,
+        "sticker": true
+      }
+    }
+  },
+  "gateway": {
+    "mode": "local",
+    "controlUi": {
+      "allowInsecureAuth": true
+    },
+    "auth": {
+      "mode": "token",
+      "token": "IhHBjOOLpqgobdanYCHAGZ1IV6sjxCMa"
+    },
+    "trustedProxies": [
+      "127.0.0.1/32"
+    ],
+    "remote": {
+      "token": "IhHBjOOLpqgobdanYCHAGZ1IV6sjxCMa"
+    }
+  },
+  "memory": {
+    "backend": "qmd"
+  },
+  "skills": {
+    "entries": {
+      "summarize": {
+        "enabled": true
+      }
+    }
+  },
+  "plugins": {
+    "entries": {
+      "whatsapp": {
+        "enabled": true
+      },
+      "discord": {
+        "enabled": true
+      },
+      "imessage": {
+        "enabled": false
+      },
+      "telegram": {
+        "enabled": true
+      },
+      "slack": {
+        "enabled": true
+      },
+      "nostr": {
+        "enabled": true
+      },
+      "signal": {
+        "enabled": false
+      },
+      "googlechat": {
+        "enabled": true
+      }
+    }
+  }
+}
